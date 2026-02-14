@@ -1,0 +1,379 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #4153b7, #9bc513);
+    overflow-x: hidden;
+}
+
+/* Background Circle */
+.bg-circle {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: #8e2de2;
+    border-radius: 50%;
+    top: -200px;
+    right: -200px;
+    opacity: 0.12;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 10%;
+    gap: 80px;
+}
+
+.hero-text {
+    max-width: 550px;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    color: #2e2e2e;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #555;
+    margin: 25px 0;
+}
+
+
+/* Buttons */
+.buttons button {
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Primary Button */
+.primary {
+    background: linear-gradient(to right, #8e2de2, #4a00e0);
+    color: white;
+}
+
+.primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(142,45,226,0.4);
+}
+
+/* Secondary Button */
+.secondary {
+    background: white;
+    border: 2px solid #8e2de2;
+    color: #8e2de2;
+}
+
+.secondary:hover {
+    background: #8e2de2;
+    color: white;
+}
+
+/* Hero Image - CIRCULAR CROP */
+.hero-image img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Features Section */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 80px 10%;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    width: 250px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+}
+
+/* Smooth Entrance Animation */
+.fade-slide {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s forwards ease;
+}
+
+.fade-slide-delay {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s forwards ease 0.3s;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/*profile*/
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #f8f9ff, #eef1ff);
+}
+
+/* Container */
+.profile-container {
+    max-width: 750px;
+    margin: 70px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Main Heading */
+.profile-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #4a00e0;
+}
+
+/* Section Headings */
+.profile-container h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+    border-left: 4px solid #8e2de2;
+    padding-left: 10px;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #8e2de2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(142,45,226,0.3);
+}
+
+/* Textarea */
+textarea {
+    resize: none;
+}
+
+/* Button */
+.primary-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: linear-gradient(to right, #8e2de2, #4a00e0);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 25px;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(142,45,226,0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-container {
+        margin: 40px 20px;
+        padding: 25px;
+    }
+}
+
+
+
+
+
+/* ===== ROADMAP PAGE ===== */
+
+.slide-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f9f9ff, #eef1ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Slides container animation base */
+.slide-card {
+    position: absolute;
+    width: 75%;
+    max-width: 900px;
+    min-height: 70vh;
+    background: white;
+    border-radius: 25px;
+    padding: 60px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.6s ease;
+    overflow-y: auto;
+}
+
+/* Active slide */
+.slide-card.active {
+    opacity: 1;
+    transform: translateX(0);
+    z-index: 2;
+}
+
+/* Previous slide animation */
+.slide-card.prev {
+    transform: translateX(-100%);
+}
+
+/* Headings */
+.slide-card h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #4a00e0;
+}
+
+.slide-card h2 {
+    margin-top: 30px;
+    color: #6a00ff;
+}
+
+.slide-card p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.slide-card ul {
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.slide-card li {
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+.navigation {
+    position: absolute;
+    bottom: 40px;
+    right: 60px;
+}
+
+.navigation button {
+    padding: 12px 25px;
+    border: none;
+    background: linear-gradient(to right, #8e2de2, #4a00e0);
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s ease;
+}
+
+.navigation button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(142,45,226,0.4);
+}
+
+/* Progress Dots */
+.progress-dots {
+    position: absolute;
+    bottom: 45px;
+    left: 60px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background: #ccc;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.dot.active {
+    background: #8e2de2;
+}
+
+
+
+
+.ai-chatbox {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 320px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    padding: 15px;
+    z-index: 999;
+}

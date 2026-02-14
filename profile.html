@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restart Career - HerCareer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="profile-container">
+
+    <h1>Restart Your Career Journey</h1>
+
+    <form id="profileForm">
+
+        <!-- Personal Info -->
+        <h2>Personal Information</h2>
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+            <label>Age</label>
+            <input type="number" id="age" min="18" max="60" required>
+        </div>
+
+        <!-- Career Gap -->
+        <h2>Career Break Details</h2>
+
+        <div class="form-group">
+            <label>How many years of career gap do you have?</label>
+            <input type="number" id="careerGap" min="0" required>
+        </div>
+
+        <!-- Previous Work -->
+        <h2>Previous Experience</h2>
+
+        <div class="form-group">
+            <label>Have you worked before?</label>
+            <select id="workedBefore" onchange="toggleExperienceDetails()" required>
+                <option value="">Select</option>
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+            </select>
+        </div>
+
+        <div id="experienceDetails" style="display:none;">
+
+            <div class="form-group">
+                <label>Which field did you work in?</label>
+                <input type="text" id="previousField" 
+                       placeholder="Example: IT, Banking, Teaching">
+            </div>
+
+            <div class="form-group">
+                <label>What job role were you doing?</label>
+                <input type="text" id="previousJob" 
+                       placeholder="Example: Software Developer, Accountant">
+            </div>
+
+        </div>
+
+        <!-- Target Domain -->
+        <h2>Target Career</h2>
+
+        <div class="form-group">
+            <label>Which domain do you want to transition into?</label>
+            <select id="targetDomain" required>
+                <option value="">Select Domain</option>
+                <option>Web Development</option>
+                <option>App Development</option>
+                <option>Data Science</option>
+                <option>Artificial Intelligence / Machine Learning</option>
+                <option>Cybersecurity</option>
+                <option>Digital Marketing</option>
+            </select>
+        </div>
+
+        <!-- Skills -->
+        <h2>Your Existing Skills</h2>
+
+        <div class="form-group">
+            <label>List your known skills (comma separated)</label>
+            <textarea 
+                id="skills" 
+                rows="4"
+                placeholder="Example: Communication, Excel, Python"
+                required>
+            </textarea>
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Generate My Career Path
+        </button>
+
+    </form>
+
+</div>
+
+<script>
+function toggleExperienceDetails() {
+    const worked = document.getElementById("workedBefore").value;
+    const details = document.getElementById("experienceDetails");
+
+    if (worked === "Yes") {
+        details.style.display = "block";
+    } else {
+        details.style.display = "none";
+    }
+}
+</script>
+
+<script src="profile.js"></script>
+
+</body>
+</html>
